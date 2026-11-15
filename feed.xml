@@ -6,8 +6,16 @@
     <description>Practical bike maintenance, what wears out when, and what a bike really costs — from the team behind Bike Stories.</description>
     <language>en</language>
     <atom:link href="https://bike-stories.12f.dk/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 08 Nov 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 15 Nov 2026 08:00:00 +0000</lastBuildDate>
 
+    <item>
+      <title>What a bike actually costs per kilometre, and how to work yours out</title>
+      <link>https://bike-stories.12f.dk/blog/what-a-bike-costs-per-kilometre/</link>
+      <guid isPermaLink="true">https://bike-stories.12f.dk/blog/what-a-bike-costs-per-kilometre/</guid>
+      <pubDate>Sun, 15 Nov 2026 08:00:00 +0000</pubDate>
+      <category>costs</category>
+      <description>A bike spends money in five places: chain, tyres, tubes, the small stuff and labour. A 3,000 km year at US prices, and how to keep your own.</description>
+    </item>
     <item>
       <title>Bike tools worth owning, and what each one saves you</title>
       <link>https://bike-stories.12f.dk/blog/bike-tools-worth-owning/</link>

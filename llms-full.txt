@@ -48,6 +48,10 @@ Bike Stories is an iPhone app that keeps the whole story of every bike you own. 
 
 The Bike Stories blog publishes practical bicycle maintenance guidance — what wears out and when, how to keep a service history, and what a bike really costs to run — at https://bike-stories.12f.dk/blog/ (RSS feed: https://bike-stories.12f.dk/feed.xml). Posts are tagged `maintenance`, `parts-and-wear`, `costs`, `riding` or `kids`.
 
+### What a bike actually costs per kilometre, and how to work yours out (2026-11-15, costs)
+https://bike-stories.12f.dk/blog/what-a-bike-costs-per-kilometre/
+A practical guide to working out what your bike costs to run, per kilometre. It breaks the running cost into the line items that wear (chain, tyres, tubes and the small stuff) plus labour, gives current US street price ranges for each, works a full example for a commuter riding 3,000 km a year to a figure of about 9c per kilometre, says what the number excludes (purchase price, gear, upgrades, e-bike battery), explains which parts are worth paying more for, and compares the ways to keep the number (a notebook, a spreadsheet, and the log apps ProBikeGarage and Fettle) with their real prices.
+
 ### Bike tools worth owning, and what each one saves you (2026-11-08, maintenance)
 https://bike-stories.12f.dk/blog/bike-tools-worth-owning/
 A buying guide for riders building a home toolkit on a budget. It ranks the tools worth owning by what each one saves: a shop visit, an expensive part, or a safety margin, and names the five to buy first (a floor pump with a gauge, a hex and Torx driver set, a chain checker, a puncture kit, and a low- range torque wrench) with street price ranges. It covers the chain-wear limits a checker actually measures (0.5% for 11/12-speed, 0.75% for 10-speed or fewer, 1.0% single speed), when to buy the rest such as a chain whip, cassette lockring, and spoke wrench, and the convenience tools that do not earn their drawer.

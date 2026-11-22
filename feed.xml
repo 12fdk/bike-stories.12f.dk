@@ -6,8 +6,16 @@
     <description>Practical bike maintenance, what wears out when, and what a bike really costs — from the team behind Bike Stories.</description>
     <language>en</language>
     <atom:link href="https://bike-stories.12f.dk/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 15 Nov 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 08:00:00 +0000</lastBuildDate>
 
+    <item>
+      <title>How to store a bike for the winter, and where a truing stand goes</title>
+      <link>https://bike-stories.12f.dk/blog/storing-a-bike-for-winter/</link>
+      <guid isPermaLink="true">https://bike-stories.12f.dk/blog/storing-a-bike-for-winter/</guid>
+      <pubDate>Sun, 22 Nov 2026 08:00:00 +0000</pubDate>
+      <category>riding</category>
+      <description>Store a bike for the winter: wash and dry, lube the chain, brake check, battery at 30-60%, tyres set, hung off the ground. Plus where the truing stand goes.</description>
+    </item>
     <item>
       <title>What a bike actually costs per kilometre, and how to work yours out</title>
       <link>https://bike-stories.12f.dk/blog/what-a-bike-costs-per-kilometre/</link>

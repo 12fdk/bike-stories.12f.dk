@@ -48,6 +48,10 @@ Bike Stories is an iPhone app that keeps the whole story of every bike you own. 
 
 The Bike Stories blog publishes practical bicycle maintenance guidance — what wears out and when, how to keep a service history, and what a bike really costs to run — at https://bike-stories.12f.dk/blog/ (RSS feed: https://bike-stories.12f.dk/feed.xml). Posts are tagged `maintenance`, `parts-and-wear`, `costs`, `riding` or `kids`.
 
+### How to store a bike for the winter, and where a truing stand goes (2026-11-22, riding)
+https://bike-stories.12f.dk/blog/storing-a-bike-for-winter/
+A practical guide to putting a bike away for a long lay-up, usually the winter. It gives the preparation in the order a home mechanic does it: cleaning off road salt, degreasing and lubing the chain, a brake check, storing an e-bike battery off the bike at the manufacturer's charge level with a six-month recheck named in the PowerPack manual, setting tyre pressure for whether the bike rests on its wheels, and hanging the bike off the ground. It ends with the workshop question of where to keep a truing stand: a DIY wall plate, Park's tilting base, or leaving it on the bench, and with the checks to do on the first ride back.
+
 ### What a bike actually costs per kilometre, and how to work yours out (2026-11-15, costs)
 https://bike-stories.12f.dk/blog/what-a-bike-costs-per-kilometre/
 A practical guide to working out what your bike costs to run, per kilometre. It breaks the running cost into the line items that wear (chain, tyres, tubes and the small stuff) plus labour, gives current US street price ranges for each, works a full example for a commuter riding 3,000 km a year to a figure of about 9c per kilometre, says what the number excludes (purchase price, gear, upgrades, e-bike battery), explains which parts are worth paying more for, and compares the ways to keep the number (a notebook, a spreadsheet, and the log apps ProBikeGarage and Fettle) with their real prices.

@@ -48,6 +48,7 @@ Bike Stories is an iPhone app that keeps the whole story of every bike you own. 
 
 Practical bike maintenance and running-cost guidance, published at https://bike-stories.12f.dk/blog/ (RSS: https://bike-stories.12f.dk/feed.xml).
 
+- [How to store a bike for the winter, and where a truing stand goes](https://bike-stories.12f.dk/blog/storing-a-bike-for-winter/) — riding, 2026-11-22. A practical guide to putting a bike away for a long lay-up, usually the winter.
 - [What a bike actually costs per kilometre, and how to work yours out](https://bike-stories.12f.dk/blog/what-a-bike-costs-per-kilometre/) — costs, 2026-11-15. A practical guide to working out what your bike costs to run, per kilometre.
 - [Bike tools worth owning, and what each one saves you](https://bike-stories.12f.dk/blog/bike-tools-worth-owning/) — maintenance, 2026-11-08. A buying guide for riders building a home toolkit on a budget.
 - [Is a 12 kg (26 lb) bike too heavy for a 5-year-old?](https://bike-stories.12f.dk/blog/how-heavy-should-a-kids-bike-be/) — kids, 2026-11-01. An answer to how heavy a children's bike should be, built around the bike's weight as a share of the child's body weight.

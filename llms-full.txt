@@ -48,6 +48,10 @@ Bike Stories is an iPhone app that keeps the whole story of every bike you own. 
 
 The Bike Stories blog publishes practical bicycle maintenance guidance — what wears out and when, how to keep a service history, and what a bike really costs to run — at https://bike-stories.12f.dk/blog/ (RSS feed: https://bike-stories.12f.dk/feed.xml). Posts are tagged `maintenance`, `parts-and-wear`, `costs`, `riding` or `kids`.
 
+### When to replace a bike chain, and what it costs if you wait (2026-11-29, parts-and-wear)
+https://bike-stories.12f.dk/blog/when-to-replace-a-bike-chain/
+A practical guide to deciding when a bike chain needs replacing. It gives the elongation limits by drivetrain speed (0.5% for 11-13 speed, 0.75% for 8-10 speed, about 1.0% for single-speed), how to measure with a chain checker or a ruler including the things that move the reading, why a worn chain wears the cassette and chainring, what waiting costs in typical US street parts prices, and rough planning distance ranges for when to start checking.
+
 ### How to store a bike for the winter, and where a truing stand goes (2026-11-22, riding)
 https://bike-stories.12f.dk/blog/storing-a-bike-for-winter/
 A practical guide to putting a bike away for a long lay-up, usually the winter. It gives the preparation in the order a home mechanic does it: cleaning off road salt, degreasing and lubing the chain, a brake check, storing an e-bike battery off the bike at the manufacturer's charge level with a six-month recheck named in the PowerPack manual, setting tyre pressure for whether the bike rests on its wheels, and hanging the bike off the ground. It ends with the workshop question of where to keep a truing stand: a DIY wall plate, Park's tilting base, or leaving it on the bench, and with the checks to do on the first ride back.

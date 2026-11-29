@@ -6,8 +6,16 @@
     <description>Practical bike maintenance, what wears out when, and what a bike really costs — from the team behind Bike Stories.</description>
     <language>en</language>
     <atom:link href="https://bike-stories.12f.dk/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 22 Nov 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:00:00 +0000</lastBuildDate>
 
+    <item>
+      <title>When to replace a bike chain, and what it costs if you wait</title>
+      <link>https://bike-stories.12f.dk/blog/when-to-replace-a-bike-chain/</link>
+      <guid isPermaLink="true">https://bike-stories.12f.dk/blog/when-to-replace-a-bike-chain/</guid>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 +0000</pubDate>
+      <category>parts-and-wear</category>
+      <description>When to replace a bike chain: 0.5% chain wear on 11-13 speed, 0.75% on 8-10 speed. How to measure it with a checker or a ruler, and what a worn chain costs.</description>
+    </item>
     <item>
       <title>How to store a bike for the winter, and where a truing stand goes</title>
       <link>https://bike-stories.12f.dk/blog/storing-a-bike-for-winter/</link>

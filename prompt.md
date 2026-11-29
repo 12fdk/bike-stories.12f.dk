@@ -182,7 +182,7 @@ These fit the product without being about the product. When you use one, mark
 it `*(used: YYYY-MM-DD)*` here in the same commit as the post, and name it in
 your final report.
 
-1. When to replace a bike chain (and what it costs if you don't)
+1. When to replace a bike chain (and what it costs if you don't) *(used: 2026-11-29)*
 2. What a bike actually costs per kilometre, and how to work yours out *(used: 2026-11-15)*
 3. Brake pads: how to tell when they're done, and what happens if you wait
 4. A realistic service schedule for a year-round commuter bike

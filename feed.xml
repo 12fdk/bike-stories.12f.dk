@@ -6,8 +6,16 @@
     <description>Practical bike maintenance, what wears out when, and what a bike really costs — from the team behind Bike Stories.</description>
     <language>en</language>
     <atom:link href="https://bike-stories.12f.dk/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 29 Nov 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:00:00 +0000</lastBuildDate>
 
+    <item>
+      <title>Brake reach on a kid's bike, and the check that takes ten seconds</title>
+      <link>https://bike-stories.12f.dk/blog/brake-reach-on-a-kids-bike/</link>
+      <guid isPermaLink="true">https://bike-stories.12f.dk/blog/brake-reach-on-a-kids-bike/</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0000</pubDate>
+      <category>kids</category>
+      <description>Brake reach on a kid's bike: the ten-second check, the reach screw as first fix, shorter levers, and when the bike is simply too big.</description>
+    </item>
     <item>
       <title>When to replace a bike chain, and what it costs if you wait</title>
       <link>https://bike-stories.12f.dk/blog/when-to-replace-a-bike-chain/</link>

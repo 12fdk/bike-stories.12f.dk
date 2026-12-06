@@ -48,6 +48,10 @@ Bike Stories is an iPhone app that keeps the whole story of every bike you own. 
 
 The Bike Stories blog publishes practical bicycle maintenance guidance — what wears out and when, how to keep a service history, and what a bike really costs to run — at https://bike-stories.12f.dk/blog/ (RSS feed: https://bike-stories.12f.dk/feed.xml). Posts are tagged `maintenance`, `parts-and-wear`, `costs`, `riding` or `kids`.
 
+### Brake reach on a kid's bike, and the check that takes ten seconds (2026-12-06, kids)
+https://bike-stories.12f.dk/blog/brake-reach-on-a-kids-bike/
+A parent's guide to brake reach on a child's bike. It gives the squeeze check that decides whether a child can reach and use both brake levers, why a reach that is too long is a safety problem, what can be adjusted in order (the reach screw at the lever, the lever's angle on the bar, and shorter junior levers), what none of those changes can fix, and the case where the bike is too big for the child's reach and what to do about it.
+
 ### When to replace a bike chain, and what it costs if you wait (2026-11-29, parts-and-wear)
 https://bike-stories.12f.dk/blog/when-to-replace-a-bike-chain/
 A practical guide to deciding when a bike chain needs replacing. It gives the elongation limits by drivetrain speed (0.5% for 11-13 speed, 0.75% for 8-10 speed, about 1.0% for single-speed), how to measure with a chain checker or a ruler including the things that move the reading, why a worn chain wears the cassette and chainring, what waiting costs in typical US street parts prices, and rough planning distance ranges for when to start checking.

@@ -1,7 +1,7 @@
 ---
 title: "A child's first pedal bike: balance bike or stabilisers"
-metaTitle: "A child's first pedal bike: balance bike or stabilisers | Bike Stories"
-description: "Balance bike first, pedals second. What each route teaches, when a child is ready for pedals, and the brake and setup checks before the first ride off."
+metaTitle: "Balance bike vs stabilisers: which teaches a child to ride?"
+description: "Balance bike first, then pedals. Why stabilisers (training wheels) usually take longer, the sign a child is ready, and setup checks for the first ride."
 lede: "There are three routes to a child's first pedal bike, and two of them are a detour. The one that keeps working starts with two wheels and no pedals."
 excerpt: "Balance bike, stabilisers, or straight to pedals? What each one teaches, which one wastes the most time, and the four checks to do on the pedal bike before the first ride off."
 tag: kids
@@ -39,6 +39,8 @@ faq:
   - question: "Which brakes does a first pedal bike need, and which check matters most?"
     answer: "A front brake is the most important brake on a child's bike, because it is the one that stops the front wheel, and a wobble in the front wheel at low speed is the most common first-riding scare. V-brakes or cable disc brakes both work at this level; a hydraulic disc is unnecessary and harder to adjust. The check that matters most is that the child's own hand can stop the bike: a small child should be able to get their whole hand around the lever and squeeze it hard, and the brake should stop firmly before the lever reaches the grip. If it does not, the reach-adjust screw at the lever's pivot brings the lever closer to the bar, and if the lever still hits the grip, the cable needs taking up by a shop. Do this before the first ride-off, not after."
 ---
+
+**The short answer: a balance bike first, then a pedal bike without stabilisers. A balance bike teaches the hard part, balancing and steering, so a child who is steady on one is usually riding a pedal bike within a day or two. Stabilisers (training wheels) work too, but the balance has to be learned again when they come off.**
 
 You are holding the box for a child's first pedal bike, and the question is not "will they ride" but *how do they get there*. There are three routes on the shop floor — a balance bike with pedals added later, a pedal bike with training wheels, or the pedal bike alone — and two of them are detours.
 

@@ -1,7 +1,7 @@
 ---
 title: "Is a 12 kg (26 lb) bike too heavy for a 5-year-old?"
-metaTitle: "Is a 12 kg (26 lb) bike too heavy for a 5-year-old? | Bike Stories"
-description: "How heavy should a kids bike be? Why a 12 kg (26 lb) bike can be too heavy for a 5-year-old, the 30-40% rule, and how to weigh yours."
+metaTitle: "How heavy should a kids bike be? The 30-40% rule (kg + lb)"
+description: "A kids bike should weigh under about 30-40% of the child's weight, and lighter is better. Worked example for a 12 kg (26 lb) bike, and how to weigh yours."
 lede: "The box says 16-inch and the age says 5, and nothing on the shelf says whether your child can actually hold it up. Here is the one number that settles it, and how to work yours out at home."
 excerpt: "How heavy should a kids bike be? Why a 12 kg (26 lb) bike can be too heavy for a 5-year-old, the 30-40% rule, how to weigh the bike, and what you can take off if it is already heavy."
 tag: kids
@@ -42,6 +42,8 @@ faq:
   - question: "How do I weigh a kid's bike at home?"
     answer: "Weigh yourself on a bathroom scale, then weigh yourself holding the bike, and subtract. Do the same for the child, or step the child on the scale. Weigh the bike the way it will be ridden, pedals and stabilisers on, and note which accessories the number includes. Bathroom scales are coarse, so rounding to the nearest 0.5 kg (1 lb) is fine."
 ---
+
+**The short answer: a kids bike should weigh under about 30-40% of the child's body weight, and lighter is better. For an 18 kg (40 lb) child that is a 5.4-7.2 kg (12-16 lb) bike, so a 12 kg (26 lb) bike is heavy for most 5-year-olds.**
 
 You are standing over a 16-inch bike, the box says it is for a 5-year-old, and nothing on the shelf says whether your child can actually hold it up. Is this bike too heavy for my 5 year old, is the question behind most of those moments, and the answer is a single number you can work out at home with a bathroom scale.
 

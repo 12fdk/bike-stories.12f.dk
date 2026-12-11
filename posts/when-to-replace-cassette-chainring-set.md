@@ -1,6 +1,7 @@
 ---
 title: "When to replace a cassette and chainring, and when they go as a set"
-description: "How to tell when your cassette and chainring are actually worn, why a new chain can make the skipping worse, and when the whole drivetrain has to go as a set."
+metaTitle: "When to replace a bike cassette: 3 signs + km guide"
+description: "Replace the cassette when a new chain skips, the teeth look hooked, or the old chain ran far past its limit. Plus a km guide and when the chainring goes."
 lede: "A chain that catches on the chainring when you backpedal — especially on a brand-new ring with a chain that still reads under the limit — is usually the drivetrain telling you the set is wearing, not that you did the last job wrong. This is how to read it and decide what actually needs replacing."
 excerpt: "The chain wears first and measurably; the cassette and chainring wear second and quietly. How to measure the chain, read the teeth for the hooks, and tell a chain job from a set job."
 tag: parts-and-wear
@@ -32,6 +33,8 @@ howtoSteps:
   - name: "Decide between a chain and the set"
     text: "Clean chain and clean teeth means a chain only; a hooked cog or ring that a new chain skips on means the set goes with it."
 faq:
+  - question: "How many kilometres does a bike cassette last?"
+    answer: "It depends far more on the chain than on the distance. Replace the chain at the wear limit and a cassette usually lasts four or five chains; riders commonly report somewhere around 10,000-20,000 km (about 6,000-12,000 miles), less in wet and gritty conditions. Run one chain far past the limit and the cassette can be done with that one chain. Treat the distance as a reason to look, not as a replacement schedule."
   - question: "My chain reads under the wear limit but it catches on the chainring when I backpedal. What is wrong?"
     answer: "Start by trusting the number: backpedaling is not a direction the drivetrain is designed to run in, so a light catch on backpedal that disappears under forward power is often normal and not a fault. The things that make a real catch are a chain with even a little wear running on a brand-new ring with sharp teeth, a worn cassette or chainring, or a dirty, dry chain. Measure the chain at a couple of points — one overstretched link is usually the one that hangs up — and look at the teeth of the ring and the cassette for the hooked profile. If the chain is clean and the teeth are clean and it only catches on backpedal, that is the drivetrain doing what it does, not something you need to replace."
   - question: "Do I have to replace the cassette and chainring every time I replace the chain?"
@@ -41,6 +44,8 @@ faq:
   - question: "Why did my new chain make the shifting worse than the old one?"
     answer: "Because the new chain is the correct length and the drivetrain is not. A worn chain had been riding up over the teeth and gradually hooking them; it hid that wear by slipping around it. A new chain seats the way it should, and on hooked teeth it finds nothing to seat in, so it skips and catches where the old chain only muffled. The new chain is not bad and the old chain was not the problem. The chain was the cheap part all along and the cassette and chainring were wearing behind it, which is exactly why the checker is the thing worth doing before the drivetrain is gone."
 ---
+
+**The short answer: replace the cassette when you see one of three signs: a new chain skips under load on a cog, the teeth have worn into a hooked shark-fin shape, or the old chain ran well past its wear limit (0.5% on 11-13 speed, 0.75% on 8-10 speed). Replace the chain at its limit and a cassette usually lasts four or five chains, often 10,000-20,000 km (about 6,000-12,000 miles), less in wet and grit.**
 
 You just put on a new chainring. The chain still reads under the wear limit. And when you backpedal, the chain catches on the ring and, once, half lifts off. The forum answer you are half expecting is "you did something wrong," and the more useful answer is that you did not — the drivetrain is telling you something, and the something is about the set, not about the last job.
 
@@ -94,7 +99,7 @@ The decision falls out of the three readings, and it comes out one of three ways
 - **Chain, with the set still sound.** The chain is at the limit and the teeth still read clean. You replace the chain now, on purpose, before it has done the work of hooking the cogs. This is the move that pays for itself over the life of the drivetrain.
 - **The set, or a cog of it.** The chain is at the limit and the teeth read hooked, or a new chain still skips on a cog you can see is worn. Here the chain alone will not fix it, because the new chain has nowhere to seat. You replace the worn cog on a cassette, or the ring on a 1x, and you are into the expensive parts.
 
-The rule of thumb people use to keep the three in proportion is that a chainring survives roughly two chains, and a cassette survives about four — which is another way of saying the chain is the part that is cheap enough to replace before it has done its damage. You do not need to count chains to use it; you need the checker to tell you when the chain is the cheap option, because that is the only window where the decision is still cheap.
+The rule of thumb people use to keep the three in proportion is that a cassette survives about four or five chains when each chain is replaced at the limit, and the chainrings usually outlast the cassette — which is another way of saying the chain is the part that is cheap enough to replace before it has done its damage. You do not need to count chains to use it; you need the checker to tell you when the chain is the cheap option, because that is the only window where the decision is still cheap.
 
 The cost framing is the reason the whole post exists. The chain is the cheap part by an order of magnitude, and the cassette and a crankset are the parts that turn a drivetrain job into a real invoice. The checker costs less than a lunch and it is the difference between those two. There are no universal distances, no calendar dates, and no part that tells you it is wearing except by failing on you under load — so the reading, done at the point where the chain is still the cheap part, is the entire job.
 

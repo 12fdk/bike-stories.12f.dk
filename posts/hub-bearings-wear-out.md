@@ -1,7 +1,7 @@
 ---
 title: "Bike wheel rattling: hub and bearing wear, checked in ten minutes"
-metaTitle: "Hub and bearing wear: what to check and when to replace | Bike Stories"
-description: "Loose or rough bearings are a wear part with a test, not a guess: the spin-down check, the hand-roller method for play, and what a service or replace costs."
+metaTitle: "Worn wheel hub bearings: 2 checks, then service or replace"
+description: "Worn hub bearings? Spin the wheel, then roll the axle: two 10-minute checks tell you if the hub needs a service, new bearings, or nothing at all."
 lede: "A wheel that wobbles or spins down fast has bearings, not a rim, at fault. Two checks take ten minutes, and the answer decides whether you need grease, a service, or a new hub."
 excerpt: "The wobble you feel is the wheel moving inside the hub, not the rim. The spin-down check and the hand-roller test catch it before the headset goes — plus what a service and a new hub each cost."
 tag: parts-and-wear
@@ -28,6 +28,8 @@ howtoSteps:
   - name: "Decide service versus replace"
     text: "A sealed bearing with a gritty tick that spins down fast is usually a service: the seals are done and grease is in, so the bearing can be opened, cleaned and packed, or the whole bearing pressed out and a new one pressed in. If the seal has let water in and the race is pitted, the press-and-replace is the one that lasts. A cup-and-cone hub with gritty bearings can be cleaned and regreased many times for the life of the bike."
 faq:
+  - question: "How often does a wheel hub need a service?"
+    answer: "There is no fixed interval that suits every bike, because wet, gritty riding wears bearings far faster than dry miles. Do the two checks instead: spin the wheel and listen, then roll the axle between your thumbs. A quiet, smooth hub needs nothing. A tick, a grind or play means a service now: on a cup-and-cone hub that is clean, regrease and adjust; on a sealed-bearing hub it is new bearings pressed in."
   - question: "How do I know if my bike's hub bearings are worn?"
     answer: "Two checks. First, lift the wheel and spin it: a healthy hub spins for a long time and sounds quiet, while a worn one slows quickly or makes a tick or grind. Second, hold the axle between your thumbs, about two finger widths from the hub flange, and roll it slowly between your thumbs. A tick or a gritty patch as the balls roll over a worn spot is bearing wear; smooth means the hub is fine. If the wheel also wobbles side to side against a fixed point like the brake caliper, check whether the whole wheel sits in a slop (bearings) or the rim itself is out of true (a spoke problem) — the first is this post, the second is a truing job."
   - question: "Is it worth paying a shop to service hub bearings?"
@@ -37,6 +39,8 @@ faq:
   - question: "My bike wobbles at speed. Are the bearings the problem?"
     answer: "Usually not, and this is the check that separates three different repairs. A wobble that gets worse at speed and settles when you brake is most often the rim being out of true, which a spoke wrench fixes in half an hour. A wobble that is present at low speed too, where the whole wheel sits in a slop around the axle, is the bearings, and that is a service or a replace. A wobble that only shows up when you stand up out of the saddle and the load shifts to the rear hub is usually the rear bearings or the dropout alignment. The spin-down and hand-roller checks above separate the three before any parts are ordered."
 ---
+
+**The short answer: spin the wheel and listen, then roll the axle slowly between your thumbs. A long, quiet spin and a smooth roll mean the bearings are fine. A fast spin-down, a tick or a gritty patch means worn bearings: a cup-and-cone hub gets cleaned, regreased and adjusted, and a sealed hub gets new bearings pressed in.**
 
 You have a wheel that wobbles. You have been riding with it for a week, or a month, and it has gone from a thing you notice to a thing you have stopped noticing, which is the worst kind of small problem. The fix is not a spoke wrench, and it is not a new wheel. It is two checks that take ten minutes and a decision about what the bearings are actually doing.
 

@@ -48,6 +48,7 @@ Bike Stories is an iPhone app that keeps the whole story of every bike you own. 
 
 Practical bike maintenance and running-cost guidance, published at https://bike-stories.12f.dk/blog/ (RSS: https://bike-stories.12f.dk/feed.xml).
 
+- [Brake pad alignment: why the pad isn't meeting the braking surface](https://bike-stories.12f.dk/blog/brake-pad-alignment/) — maintenance, 2026-12-13. A troubleshooting guide for brake pads that are not meeting their braking surface: a disc caliper with little overlap with the rotor, a pad that meets only the edge of the braking band, and a rim brake pad that skips the rim's braking track.
 - [Brake reach on a kid's bike, and the check that takes ten seconds](https://bike-stories.12f.dk/blog/brake-reach-on-a-kids-bike/) — kids, 2026-12-06. A parent's guide to brake reach on a child's bike.
 - [When to replace a bike chain, and what it costs if you wait](https://bike-stories.12f.dk/blog/when-to-replace-a-bike-chain/) — parts-and-wear, 2026-11-29. A practical guide to deciding when a bike chain needs replacing.
 - [How to store a bike for the winter, and where a truing stand goes](https://bike-stories.12f.dk/blog/storing-a-bike-for-winter/) — riding, 2026-11-22. A practical guide to putting a bike away for a long lay-up, usually the winter.

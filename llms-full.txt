@@ -48,6 +48,10 @@ Bike Stories is an iPhone app that keeps the whole story of every bike you own. 
 
 The Bike Stories blog publishes practical bicycle maintenance guidance — what wears out and when, how to keep a service history, and what a bike really costs to run — at https://bike-stories.12f.dk/blog/ (RSS feed: https://bike-stories.12f.dk/feed.xml). Posts are tagged `maintenance`, `parts-and-wear`, `costs`, `riding` or `kids`.
 
+### Brake pad alignment: why the pad isn't meeting the braking surface (2026-12-13, maintenance)
+https://bike-stories.12f.dk/blog/brake-pad-alignment/
+A troubleshooting guide for brake pads that are not meeting their braking surface: a disc caliper with little overlap with the rotor, a pad that meets only the edge of the braking band, and a rim brake pad that skips the rim's braking track. It gives the re-centring fix in the order to try it, when to true or replace a rotor against the makers' wear limits, and how to set a rim brake pad in its slot.
+
 ### Brake reach on a kid's bike, and the check that takes ten seconds (2026-12-06, kids)
 https://bike-stories.12f.dk/blog/brake-reach-on-a-kids-bike/
 A parent's guide to brake reach on a child's bike. It gives the squeeze check that decides whether a child can reach and use both brake levers, why a reach that is too long is a safety problem, what can be adjusted in order (the reach screw at the lever, the lever's angle on the bar, and shorter junior levers), what none of those changes can fix, and the case where the bike is too big for the child's reach and what to do about it.
